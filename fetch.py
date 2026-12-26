@@ -112,8 +112,13 @@ def push_discord(items):
     text = "\n".join(lines)
     for i in range(0, len(text), 1900):
         req = urllib.request.Request(WEBHOOK, data=json.dumps({"content": text[i:i+1900]}).encode(),
-                                     headers={"Content-Type": "application/json"})
-        urllib.request.urlopen(req, timeout=20)
+                                     headers={"Content-Type": "application/json",
+                                              "User-Agent": "hot-radar/1.0 (+https://github.com)"})
+        try:
+            urllib.request.urlopen(req, timeout=20)
+        except Exception as e:
+            print(f"Discord 推送失败: {e}", file=sys.stderr)
+            return
         time.sleep(0.5)
 
 
