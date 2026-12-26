@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>热点雷达 · 分类搜索全网热点</title>
+<style>
+:root{--bg:#0f1115;--card:#171a21;--text:#e8eaed;--muted:#9aa0a6;--accent:#ff6b35;--border:#262b36}
+@media (prefers-color-scheme:light){:root{--bg:#f6f7f9;--card:#fff;--text:#1a1d23;--muted:#666;--border:#e3e6ea}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif}
+.wrap{max-width:820px;margin:0 auto;padding:28px 16px 60px}
+h1{margin:0;font-size:30px}.sub{color:var(--muted);margin:6px 0 20px;font-size:14px}
+.search{width:100%;padding:13px 16px;border:1px solid var(--border);border-radius:12px;background:var(--card);color:var(--text);font-size:16px;outline:none}
+.search:focus{border-color:var(--accent)}
+.cats{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}
+.cat{border:1px solid var(--border);background:var(--card);color:var(--text);border-radius:999px;padding:6px 16px;font-size:14px;cursor:pointer}
+.cat.on{background:var(--accent);color:#fff;border-color:var(--accent)}
+.item{display:flex;gap:12px;background:var(--card);border:1px solid var(--border);border-radius:12px;padding:14px 16px;margin-bottom:10px;text-decoration:none;color:var(--text)}
+.item:hover{border-color:var(--accent)}
+.rank{font-weight:800;color:var(--accent);font-size:18px;min-width:28px;text-align:center}
+.title{font-size:16px;line-height:1.5}
+.meta{color:var(--muted);font-size:13px;margin-top:4px}
+.tag{background:rgba(255,107,53,.15);color:var(--accent);border-radius:4px;padding:1px 6px;margin-right:5px;font-size:12px}
+.empty{color:var(--muted);text-align:center;padding:40px 0}
+footer{color:var(--muted);font-size:13px;text-align:center;margin-top:30px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<h1>🔥 热点雷达</h1>
+<div class="sub" id="updated">加载中…</div>
+<input class="search" id="q" placeholder="搜热点，比如 AI、SpaceX、NBA…">
+<div class="cats" id="cats"></div>
+<div id="list"></div>
+<footer>数据来自知乎热榜、B站热门、Google 新闻、Hacker News、GitHub，每小时更新。标题归原平台，点开看原文。</footer>
+</div>
+<script>
+const CATS=["全部","科技","财经","娱乐","体育","国际","综合"];
+let cur="全部",DATA=[];
+const catsEl=document.getElementById('cats'),listEl=document.getElementById('list'),qEl=document.getElementById('q');
+function renderCats(){catsEl.innerHTML=CATS.map(c=>`<button class="cat ${c===cur?'on':''}" data-c="${c}">${c}</button>`).join('');
+catsEl.querySelectorAll('.cat').forEach(b=>b.onclick=()=>{cur=b.dataset.c;renderCats();renderList();});}
+function renderList(){const q=qEl.value.trim().toLowerCase();
+const rows=DATA.filter(d=>(cur==="全部"||d.categories.includes(cur))&&(!q||d.title.toLowerCase().includes(q)));
+listEl.innerHTML=rows.length?rows.map((d,i)=>`<a class="item" href="${d.url}" target="_blank" rel="noopener"><div class="rank">${i+1}</div><div><div class="title">${d.title}</div><div class="meta">${d.categories.map(c=>`<span class="tag">${c}</span>`).join('')}${d.source}${d.heat?' · '+d.heat:''}</div></div></a>`).join(''):'<div class="empty">没有匹配的热点，换个词试试</div>';}
+qEl.oninput=renderList;
+fetch('data/hot.json').then(r=>r.json()).then(d=>{DATA=d.items;
+document.getElementById('updated').textContent='更新于 '+new Date(d.updated_at).toLocaleString()+' · 共 '+DATA.length+' 条热点';
+renderCats();renderList();}).catch(()=>{document.getElementById('updated').textContent='数据加载失败，稍后再来';});
+</script>
+</body>
+</html>
