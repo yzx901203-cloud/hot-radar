@@ -54,7 +54,9 @@ def fetch_zhihu():
     for e in data.get("data", []):
         t = e.get("target", {})
         if t.get("title") and t.get("id"):
-            out.append(item("知乎热榜", t["title"], f"https://www.zhihu.com/question/{t['id']}", e.get("detail_text", "")))
+            # 知乎原文常需登录，链接到标题搜索结果，免登录能看相关报道
+            url = "https://www.bing.com/search?q=" + urllib.parse.quote(t["title"])
+            out.append(item("知乎热榜", t["title"], url, e.get("detail_text", "")))
     return out
 
 
@@ -65,17 +67,14 @@ def fetch_bilibili():
             for v in data.get("data", {}).get("list", [])]
 
 
-def fetch_gnews(lang):
-    if lang == "zh":
-        url, name = "https://news.google.com/rss?hl=zh-CN&gl=CN&ceid=CN:zh-Hans", "Google新闻·中文"
-    else:
-        url, name = "https://news.google.com/rss?hl=en-US&gl=US&ceid=US:en", "Google新闻·英文"
+def fetch_rss(url, name):
+    # 用直达原文的 RSS（Google 新闻的链接是编码跳转，打开体验差）
     root = ET.fromstring(http_get(url))
     out = []
     for e in root.iter("item"):
         title, link = (e.findtext("title") or "").strip(), (e.findtext("link") or "").strip()
         if title and link:
-            out.append(item(name, title, link))
+            out.append(item(name, title, link.replace("/trad?", "/simp?")))
     return out
 
 
@@ -96,8 +95,9 @@ def fetch_github():
 
 
 SOURCES = [("知乎热榜", fetch_zhihu), ("B站热门", fetch_bilibili),
-           ("Google新闻·中文", lambda: fetch_gnews("zh")),
-           ("Google新闻·英文", lambda: fetch_gnews("en")),
+           ("BBC中文", lambda: fetch_rss("https://feeds.bbci.co.uk/zhongwen/simp/rss.xml", "BBC中文")),
+           ("IT之家", lambda: fetch_rss("https://www.ithome.com/rss/", "IT之家")),
+           ("BBC News", lambda: fetch_rss("https://feeds.bbci.co.uk/news/rss.xml", "BBC News")),
            ("Hacker News", fetch_hn), ("GitHub新星", fetch_github)]
 
 
