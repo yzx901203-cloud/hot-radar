@@ -1,11 +1,11 @@
 {
- "updated_at": "2027-01-02T07:51:59.417639+00:00",
+ "updated_at": "2027-01-02T08:42:41.844881+00:00",
  "items": [
   {
    "source": "知乎热榜",
    "title": "美国对伊朗发动新一轮大规模空袭，德黑兰传出若干爆炸声，美国为何此时再次发动袭击？后续局势会怎样演变？",
    "url": "https://www.bing.com/search?q=%E7%BE%8E%E5%9B%BD%E5%AF%B9%E4%BC%8A%E6%9C%97%E5%8F%91%E5%8A%A8%E6%96%B0%E4%B8%80%E8%BD%AE%E5%A4%A7%E8%A7%84%E6%A8%A1%E7%A9%BA%E8%A2%AD%EF%BC%8C%E5%BE%B7%E9%BB%91%E5%85%B0%E4%BC%A0%E5%87%BA%E8%8B%A5%E5%B9%B2%E7%88%86%E7%82%B8%E5%A3%B0%EF%BC%8C%E7%BE%8E%E5%9B%BD%E4%B8%BA%E4%BD%95%E6%AD%A4%E6%97%B6%E5%86%8D%E6%AC%A1%E5%8F%91%E5%8A%A8%E8%A2%AD%E5%87%BB%EF%BC%9F%E5%90%8E%E7%BB%AD%E5%B1%80%E5%8A%BF%E4%BC%9A%E6%80%8E%E6%A0%B7%E6%BC%94%E5%8F%98%EF%BC%9F",
-   "heat": "5229 万热度",
+   "heat": "5153 万热度",
    "categories": [
     "国际"
    ]
@@ -14,7 +14,7 @@
    "source": "知乎热榜",
    "title": "手机国补退出后，部分机型降价千元，如何看待这一现象?",
    "url": "https://www.bing.com/search?q=%E6%89%8B%E6%9C%BA%E5%9B%BD%E8%A1%A5%E9%80%80%E5%87%BA%E5%90%8E%EF%BC%8C%E9%83%A8%E5%88%86%E6%9C%BA%E5%9E%8B%E9%99%8D%E4%BB%B7%E5%8D%83%E5%85%83%EF%BC%8C%E5%A6%82%E4%BD%95%E7%9C%8B%E5%BE%85%E8%BF%99%E4%B8%80%E7%8E%B0%E8%B1%A1%3F",
-   "heat": "772 万热度",
+   "heat": "834 万热度",
    "categories": [
     "科技"
    ]
@@ -23,52 +23,61 @@
    "source": "知乎热榜",
    "title": "曝以色列认为伊朗最高领袖穆杰塔巴·哈梅内伊已身亡，具体情况如何？若属实对伊朗及战事走势会有怎样的影响？",
    "url": "https://www.bing.com/search?q=%E6%9B%9D%E4%BB%A5%E8%89%B2%E5%88%97%E8%AE%A4%E4%B8%BA%E4%BC%8A%E6%9C%97%E6%9C%80%E9%AB%98%E9%A2%86%E8%A2%96%E7%A9%86%E6%9D%B0%E5%A1%94%E5%B7%B4%C2%B7%E5%93%88%E6%A2%85%E5%86%85%E4%BC%8A%E5%B7%B2%E8%BA%AB%E4%BA%A1%EF%BC%8C%E5%85%B7%E4%BD%93%E6%83%85%E5%86%B5%E5%A6%82%E4%BD%95%EF%BC%9F%E8%8B%A5%E5%B1%9E%E5%AE%9E%E5%AF%B9%E4%BC%8A%E6%9C%97%E5%8F%8A%E6%88%98%E4%BA%8B%E8%B5%B0%E5%8A%BF%E4%BC%9A%E6%9C%89%E6%80%8E%E6%A0%B7%E7%9A%84%E5%BD%B1%E5%93%8D%EF%BC%9F",
-   "heat": "527 万热度",
+   "heat": "561 万热度",
    "categories": [
     "国际"
+   ]
+  },
+  {
+   "source": "知乎热榜",
+   "title": "茅于轼先生离世，享年 98 岁，他有哪些经济学成就？",
+   "url": "https://www.bing.com/search?q=%E8%8C%85%E4%BA%8E%E8%BD%BC%E5%85%88%E7%94%9F%E7%A6%BB%E4%B8%96%EF%BC%8C%E4%BA%AB%E5%B9%B4%2098%20%E5%B2%81%EF%BC%8C%E4%BB%96%E6%9C%89%E5%93%AA%E4%BA%9B%E7%BB%8F%E6%B5%8E%E5%AD%A6%E6%88%90%E5%B0%B1%EF%BC%9F",
+   "heat": "303 万热度",
+   "categories": [
+    "财经"
    ]
   },
   {
    "source": "知乎热榜",
    "title": "安徽卫视推出主持人、观众、演员全员AI阵容跨年晚会，网友吐槽到底是因其制作水平不佳还是对AI脸厌烦了？",
    "url": "https://www.bing.com/search?q=%E5%AE%89%E5%BE%BD%E5%8D%AB%E8%A7%86%E6%8E%A8%E5%87%BA%E4%B8%BB%E6%8C%81%E4%BA%BA%E3%80%81%E8%A7%82%E4%BC%97%E3%80%81%E6%BC%94%E5%91%98%E5%85%A8%E5%91%98AI%E9%98%B5%E5%AE%B9%E8%B7%A8%E5%B9%B4%E6%99%9A%E4%BC%9A%EF%BC%8C%E7%BD%91%E5%8F%8B%E5%90%90%E6%A7%BD%E5%88%B0%E5%BA%95%E6%98%AF%E5%9B%A0%E5%85%B6%E5%88%B6%E4%BD%9C%E6%B0%B4%E5%B9%B3%E4%B8%8D%E4%BD%B3%E8%BF%98%E6%98%AF%E5%AF%B9AI%E8%84%B8%E5%8E%8C%E7%83%A6%E4%BA%86%EF%BC%9F",
-   "heat": "294 万热度",
+   "heat": "302 万热度",
    "categories": [
     "科技"
    ]
   },
   {
    "source": "知乎热榜",
-   "title": "很多年轻人抢着降薪入职「大厂幼年体」，这是为啥？怎么在 2027 年找到「2012 的字节跳动」？",
-   "url": "https://www.bing.com/search?q=%E5%BE%88%E5%A4%9A%E5%B9%B4%E8%BD%BB%E4%BA%BA%E6%8A%A2%E7%9D%80%E9%99%8D%E8%96%AA%E5%85%A5%E8%81%8C%E3%80%8C%E5%A4%A7%E5%8E%82%E5%B9%BC%E5%B9%B4%E4%BD%93%E3%80%8D%EF%BC%8C%E8%BF%99%E6%98%AF%E4%B8%BA%E5%95%A5%EF%BC%9F%E6%80%8E%E4%B9%88%E5%9C%A8%202027%20%E5%B9%B4%E6%89%BE%E5%88%B0%E3%80%8C2012%20%E7%9A%84%E5%AD%97%E8%8A%82%E8%B7%B3%E5%8A%A8%E3%80%8D%EF%BC%9F",
-   "heat": "253 万热度",
-   "categories": [
-    "综合"
-   ]
-  },
-  {
-   "source": "知乎热榜",
    "title": "美军在对伊朗新一轮打击中投下 GBU-43「炸弹之母」，为何时隔十年再次启用这种炸弹？威力有多大？",
    "url": "https://www.bing.com/search?q=%E7%BE%8E%E5%86%9B%E5%9C%A8%E5%AF%B9%E4%BC%8A%E6%9C%97%E6%96%B0%E4%B8%80%E8%BD%AE%E6%89%93%E5%87%BB%E4%B8%AD%E6%8A%95%E4%B8%8B%20GBU-43%E3%80%8C%E7%82%B8%E5%BC%B9%E4%B9%8B%E6%AF%8D%E3%80%8D%EF%BC%8C%E4%B8%BA%E4%BD%95%E6%97%B6%E9%9A%94%E5%8D%81%E5%B9%B4%E5%86%8D%E6%AC%A1%E5%90%AF%E7%94%A8%E8%BF%99%E7%A7%8D%E7%82%B8%E5%BC%B9%EF%BC%9F%E5%A8%81%E5%8A%9B%E6%9C%89%E5%A4%9A%E5%A4%A7%EF%BC%9F",
-   "heat": "253 万热度",
+   "heat": "290 万热度",
    "categories": [
     "国际"
    ]
   },
   {
    "source": "知乎热榜",
-   "title": "如何看待高中班主任叫班里跑得快的学生帮忙抢食堂干拌面，和学生像朋友一样相处？",
-   "url": "https://www.bing.com/search?q=%E5%A6%82%E4%BD%95%E7%9C%8B%E5%BE%85%E9%AB%98%E4%B8%AD%E7%8F%AD%E4%B8%BB%E4%BB%BB%E5%8F%AB%E7%8F%AD%E9%87%8C%E8%B7%91%E5%BE%97%E5%BF%AB%E7%9A%84%E5%AD%A6%E7%94%9F%E5%B8%AE%E5%BF%99%E6%8A%A2%E9%A3%9F%E5%A0%82%E5%B9%B2%E6%8B%8C%E9%9D%A2%EF%BC%8C%E5%92%8C%E5%AD%A6%E7%94%9F%E5%83%8F%E6%9C%8B%E5%8F%8B%E4%B8%80%E6%A0%B7%E7%9B%B8%E5%A4%84%EF%BC%9F",
-   "heat": "253 万热度",
+   "title": "羽绒成本持续走高，为什么市面上一直没有出现「鸡绒服」？",
+   "url": "https://www.bing.com/search?q=%E7%BE%BD%E7%BB%92%E6%88%90%E6%9C%AC%E6%8C%81%E7%BB%AD%E8%B5%B0%E9%AB%98%EF%BC%8C%E4%B8%BA%E4%BB%80%E4%B9%88%E5%B8%82%E9%9D%A2%E4%B8%8A%E4%B8%80%E7%9B%B4%E6%B2%A1%E6%9C%89%E5%87%BA%E7%8E%B0%E3%80%8C%E9%B8%A1%E7%BB%92%E6%9C%8D%E3%80%8D%EF%BC%9F",
+   "heat": "277 万热度",
    "categories": [
     "综合"
    ]
   },
   {
    "source": "知乎热榜",
-   "title": "羽绒成本持续走高，为什么市面上一直没有出现「鸡绒服」？",
-   "url": "https://www.bing.com/search?q=%E7%BE%BD%E7%BB%92%E6%88%90%E6%9C%AC%E6%8C%81%E7%BB%AD%E8%B5%B0%E9%AB%98%EF%BC%8C%E4%B8%BA%E4%BB%80%E4%B9%88%E5%B8%82%E9%9D%A2%E4%B8%8A%E4%B8%80%E7%9B%B4%E6%B2%A1%E6%9C%89%E5%87%BA%E7%8E%B0%E3%80%8C%E9%B8%A1%E7%BB%92%E6%9C%8D%E3%80%8D%EF%BC%9F",
-   "heat": "250 万热度",
+   "title": "如何看待高中班主任叫班里跑得快的学生帮忙抢食堂干拌面，和学生像朋友一样相处？",
+   "url": "https://www.bing.com/search?q=%E5%A6%82%E4%BD%95%E7%9C%8B%E5%BE%85%E9%AB%98%E4%B8%AD%E7%8F%AD%E4%B8%BB%E4%BB%BB%E5%8F%AB%E7%8F%AD%E9%87%8C%E8%B7%91%E5%BE%97%E5%BF%AB%E7%9A%84%E5%AD%A6%E7%94%9F%E5%B8%AE%E5%BF%99%E6%8A%A2%E9%A3%9F%E5%A0%82%E5%B9%B2%E6%8B%8C%E9%9D%A2%EF%BC%8C%E5%92%8C%E5%AD%A6%E7%94%9F%E5%83%8F%E6%9C%8B%E5%8F%8B%E4%B8%80%E6%A0%B7%E7%9B%B8%E5%A4%84%EF%BC%9F",
+   "heat": "257 万热度",
+   "categories": [
+    "综合"
+   ]
+  },
+  {
+   "source": "知乎热榜",
+   "title": "很多年轻人抢着降薪入职「大厂幼年体」，这是为啥？怎么在 2027 年找到「2012 的字节跳动」？",
+   "url": "https://www.bing.com/search?q=%E5%BE%88%E5%A4%9A%E5%B9%B4%E8%BD%BB%E4%BA%BA%E6%8A%A2%E7%9D%80%E9%99%8D%E8%96%AA%E5%85%A5%E8%81%8C%E3%80%8C%E5%A4%A7%E5%8E%82%E5%B9%BC%E5%B9%B4%E4%BD%93%E3%80%8D%EF%BC%8C%E8%BF%99%E6%98%AF%E4%B8%BA%E5%95%A5%EF%BC%9F%E6%80%8E%E4%B9%88%E5%9C%A8%202027%20%E5%B9%B4%E6%89%BE%E5%88%B0%E3%80%8C2012%20%E7%9A%84%E5%AD%97%E8%8A%82%E8%B7%B3%E5%8A%A8%E3%80%8D%EF%BC%9F",
+   "heat": "256 万热度",
    "categories": [
     "综合"
    ]
@@ -77,16 +86,7 @@
    "source": "知乎热榜",
    "title": "比亚迪2026年销量突破460万辆，海外销量首次超过180万辆，同比增长76.5%，如何评价这一成绩？",
    "url": "https://www.bing.com/search?q=%E6%AF%94%E4%BA%9A%E8%BF%AA2026%E5%B9%B4%E9%94%80%E9%87%8F%E7%AA%81%E7%A0%B4460%E4%B8%87%E8%BE%86%EF%BC%8C%E6%B5%B7%E5%A4%96%E9%94%80%E9%87%8F%E9%A6%96%E6%AC%A1%E8%B6%85%E8%BF%87180%E4%B8%87%E8%BE%86%EF%BC%8C%E5%90%8C%E6%AF%94%E5%A2%9E%E9%95%BF76.5%25%EF%BC%8C%E5%A6%82%E4%BD%95%E8%AF%84%E4%BB%B7%E8%BF%99%E4%B8%80%E6%88%90%E7%BB%A9%EF%BC%9F",
-   "heat": "212 万热度",
-   "categories": [
-    "综合"
-   ]
-  },
-  {
-   "source": "知乎热榜",
-   "title": "为什么我看鲁提辖拳打镇关西会觉得后者罪不至死？",
-   "url": "https://www.bing.com/search?q=%E4%B8%BA%E4%BB%80%E4%B9%88%E6%88%91%E7%9C%8B%E9%B2%81%E6%8F%90%E8%BE%96%E6%8B%B3%E6%89%93%E9%95%87%E5%85%B3%E8%A5%BF%E4%BC%9A%E8%A7%89%E5%BE%97%E5%90%8E%E8%80%85%E7%BD%AA%E4%B8%8D%E8%87%B3%E6%AD%BB%EF%BC%9F",
-   "heat": "178 万热度",
+   "heat": "213 万热度",
    "categories": [
     "综合"
    ]
@@ -95,7 +95,7 @@
    "source": "知乎热榜",
    "title": "怎么看待Anthropic 跨年道歉，Claude 把用户聊天发给第三方长达两年半，企业版也未能幸免？",
    "url": "https://www.bing.com/search?q=%E6%80%8E%E4%B9%88%E7%9C%8B%E5%BE%85Anthropic%20%E8%B7%A8%E5%B9%B4%E9%81%93%E6%AD%89%EF%BC%8CClaude%20%E6%8A%8A%E7%94%A8%E6%88%B7%E8%81%8A%E5%A4%A9%E5%8F%91%E7%BB%99%E7%AC%AC%E4%B8%89%E6%96%B9%E9%95%BF%E8%BE%BE%E4%B8%A4%E5%B9%B4%E5%8D%8A%EF%BC%8C%E4%BC%81%E4%B8%9A%E7%89%88%E4%B9%9F%E6%9C%AA%E8%83%BD%E5%B9%B8%E5%85%8D%EF%BC%9F",
-   "heat": "169 万热度",
+   "heat": "193 万热度",
    "categories": [
     "综合"
    ]
@@ -104,43 +104,52 @@
    "source": "知乎热榜",
    "title": "消息称以色列试图刺杀伊朗最高领袖，伊朗方面表示已向敌方目标发射导弹，本轮冲突可能会持续多久？",
    "url": "https://www.bing.com/search?q=%E6%B6%88%E6%81%AF%E7%A7%B0%E4%BB%A5%E8%89%B2%E5%88%97%E8%AF%95%E5%9B%BE%E5%88%BA%E6%9D%80%E4%BC%8A%E6%9C%97%E6%9C%80%E9%AB%98%E9%A2%86%E8%A2%96%EF%BC%8C%E4%BC%8A%E6%9C%97%E6%96%B9%E9%9D%A2%E8%A1%A8%E7%A4%BA%E5%B7%B2%E5%90%91%E6%95%8C%E6%96%B9%E7%9B%AE%E6%A0%87%E5%8F%91%E5%B0%84%E5%AF%BC%E5%BC%B9%EF%BC%8C%E6%9C%AC%E8%BD%AE%E5%86%B2%E7%AA%81%E5%8F%AF%E8%83%BD%E4%BC%9A%E6%8C%81%E7%BB%AD%E5%A4%9A%E4%B9%85%EF%BC%9F",
-   "heat": "161 万热度",
+   "heat": "173 万热度",
    "categories": [
     "国际"
    ]
   },
   {
    "source": "知乎热榜",
-   "title": "南大碎尸案靠谱线索有哪些?",
-   "url": "https://www.bing.com/search?q=%E5%8D%97%E5%A4%A7%E7%A2%8E%E5%B0%B8%E6%A1%88%E9%9D%A0%E8%B0%B1%E7%BA%BF%E7%B4%A2%E6%9C%89%E5%93%AA%E4%BA%9B%3F",
-   "heat": "152 万热度",
-   "categories": [
-    "综合"
-   ]
-  },
-  {
-   "source": "知乎热榜",
-   "title": "为什么草原只长草不长树呢？为什么会出现这种情况？",
-   "url": "https://www.bing.com/search?q=%E4%B8%BA%E4%BB%80%E4%B9%88%E8%8D%89%E5%8E%9F%E5%8F%AA%E9%95%BF%E8%8D%89%E4%B8%8D%E9%95%BF%E6%A0%91%E5%91%A2%EF%BC%9F%E4%B8%BA%E4%BB%80%E4%B9%88%E4%BC%9A%E5%87%BA%E7%8E%B0%E8%BF%99%E7%A7%8D%E6%83%85%E5%86%B5%EF%BC%9F",
-   "heat": "144 万热度",
-   "categories": [
-    "综合"
-   ]
-  },
-  {
-   "source": "知乎热榜",
-   "title": "鉴于ChatGPT频繁重置，这是否意味着算力成本已大幅降低？",
-   "url": "https://www.bing.com/search?q=%E9%89%B4%E4%BA%8EChatGPT%E9%A2%91%E7%B9%81%E9%87%8D%E7%BD%AE%EF%BC%8C%E8%BF%99%E6%98%AF%E5%90%A6%E6%84%8F%E5%91%B3%E7%9D%80%E7%AE%97%E5%8A%9B%E6%88%90%E6%9C%AC%E5%B7%B2%E5%A4%A7%E5%B9%85%E9%99%8D%E4%BD%8E%EF%BC%9F",
-   "heat": "129 万热度",
+   "title": "邓煜称AI只是加速人类探索数学与未知的工具，不存在人和AI的「零和博弈」，你怎么看待他的观点？",
+   "url": "https://www.bing.com/search?q=%E9%82%93%E7%85%9C%E7%A7%B0AI%E5%8F%AA%E6%98%AF%E5%8A%A0%E9%80%9F%E4%BA%BA%E7%B1%BB%E6%8E%A2%E7%B4%A2%E6%95%B0%E5%AD%A6%E4%B8%8E%E6%9C%AA%E7%9F%A5%E7%9A%84%E5%B7%A5%E5%85%B7%EF%BC%8C%E4%B8%8D%E5%AD%98%E5%9C%A8%E4%BA%BA%E5%92%8CAI%E7%9A%84%E3%80%8C%E9%9B%B6%E5%92%8C%E5%8D%9A%E5%BC%88%E3%80%8D%EF%BC%8C%E4%BD%A0%E6%80%8E%E4%B9%88%E7%9C%8B%E5%BE%85%E4%BB%96%E7%9A%84%E8%A7%82%E7%82%B9%EF%BC%9F",
+   "heat": "134 万热度",
    "categories": [
     "科技"
+   ]
+  },
+  {
+   "source": "知乎热榜",
+   "title": "曝《复联 5》4K 完整版网络泄露，是真的吗？这类泄露会对票房和发行造成多大影响？",
+   "url": "https://www.bing.com/search?q=%E6%9B%9D%E3%80%8A%E5%A4%8D%E8%81%94%205%E3%80%8B4K%20%E5%AE%8C%E6%95%B4%E7%89%88%E7%BD%91%E7%BB%9C%E6%B3%84%E9%9C%B2%EF%BC%8C%E6%98%AF%E7%9C%9F%E7%9A%84%E5%90%97%EF%BC%9F%E8%BF%99%E7%B1%BB%E6%B3%84%E9%9C%B2%E4%BC%9A%E5%AF%B9%E7%A5%A8%E6%88%BF%E5%92%8C%E5%8F%91%E8%A1%8C%E9%80%A0%E6%88%90%E5%A4%9A%E5%A4%A7%E5%BD%B1%E5%93%8D%EF%BC%9F",
+   "heat": "132 万热度",
+   "categories": [
+    "娱乐"
+   ]
+  },
+  {
+   "source": "知乎热榜",
+   "title": "南大碎尸案靠谱线索有哪些?",
+   "url": "https://www.bing.com/search?q=%E5%8D%97%E5%A4%A7%E7%A2%8E%E5%B0%B8%E6%A1%88%E9%9D%A0%E8%B0%B1%E7%BA%BF%E7%B4%A2%E6%9C%89%E5%93%AA%E4%BA%9B%3F",
+   "heat": "131 万热度",
+   "categories": [
+    "综合"
+   ]
+  },
+  {
+   "source": "B站热门",
+   "title": "《千万别报恩》「开番了!可灵原创动画大赛」",
+   "url": "https://www.bilibili.com/video/BV1hC2vzXEWT",
+   "heat": "64万播放",
+   "categories": [
+    "综合"
    ]
   },
   {
    "source": "B站热门",
    "title": "《真正の信息位》",
    "url": "https://www.bilibili.com/video/BV1w42tzHE9j",
-   "heat": "204万播放",
+   "heat": "222万播放",
    "categories": [
     "综合"
    ]
@@ -149,7 +158,16 @@
    "source": "B站热门",
    "title": "🐔替宗主\"你干嘛\"的坤🐔【鬼畜星探】",
    "url": "https://www.bilibili.com/video/BV1on2bz5Es2",
-   "heat": "77万播放",
+   "heat": "86万播放",
+   "categories": [
+    "综合"
+   ]
+  },
+  {
+   "source": "B站热门",
+   "title": "【独家】《凡人修仙传之慕兰之战》第31集【总第207集】",
+   "url": "https://www.bilibili.com/video/BV1pA2BzmED6",
+   "heat": "288万播放",
    "categories": [
     "综合"
    ]
@@ -158,52 +176,25 @@
    "source": "B站热门",
    "title": "为什么今年很有年味呢，因为这些全都是我们00后的童年【AI全民制作人】",
    "url": "https://www.bilibili.com/video/BV1Kr2Pz9EKu",
-   "heat": "240万播放",
+   "heat": "247万播放",
    "categories": [
     "科技"
-   ]
-  },
-  {
-   "source": "B站热门",
-   "title": "【独家】《凡人修仙传之慕兰之战》第31集【总第207集】",
-   "url": "https://www.bilibili.com/video/BV1pA2BzmED6",
-   "heat": "264万播放",
-   "categories": [
-    "综合"
    ]
   },
   {
    "source": "B站热门",
    "title": "【AGI王】梁武锋VS马斯克【可灵AI动画百万挑战赛】",
    "url": "https://www.bilibili.com/video/BV1hE2azVEAQ",
-   "heat": "78万播放",
+   "heat": "87万播放",
    "categories": [
     "科技"
    ]
   },
   {
    "source": "B站热门",
-   "title": "“姑娘你爸出轨了 为了你我没离婚”",
-   "url": "https://www.bilibili.com/video/BV1ok2tzgE5k",
-   "heat": "130万播放",
-   "categories": [
-    "综合"
-   ]
-  },
-  {
-   "source": "B站热门",
-   "title": "普通人生活存档指南",
-   "url": "https://www.bilibili.com/video/BV1ER24zVE2f",
-   "heat": "233万播放",
-   "categories": [
-    "综合"
-   ]
-  },
-  {
-   "source": "B站热门",
-   "title": "我有一个超能力，按住这本书，我的声音就会变成字",
-   "url": "https://www.bilibili.com/video/BV1fk2azdENe",
-   "heat": "140万播放",
+   "title": "嫉妒是自卑的外化",
+   "url": "https://www.bilibili.com/video/BV1nN2izBEJm",
+   "heat": "28万播放",
    "categories": [
     "综合"
    ]
@@ -212,16 +203,43 @@
    "source": "B站热门",
    "title": "《天师且慢》第二回 | 【天下第一丑】你丑到我了！滚开，你这个吃人的妖怪！用GPT6.3配合可灵4.5preview，7小时独立完成22分钟【UP动画剧场】",
    "url": "https://www.bilibili.com/video/BV1xn2xzmEG8",
-   "heat": "83万播放",
+   "heat": "87万播放",
    "categories": [
     "科技"
    ]
   },
   {
    "source": "B站热门",
+   "title": "普通人生活存档指南",
+   "url": "https://www.bilibili.com/video/BV1ER24zVE2f",
+   "heat": "240万播放",
+   "categories": [
+    "综合"
+   ]
+  },
+  {
+   "source": "B站热门",
    "title": "第二篇章：月升 精彩全程回顾【2026最美的夜 bilibili跨年晚会】",
    "url": "https://www.bilibili.com/video/BV1JpUozeEW2",
-   "heat": "218万播放",
+   "heat": "223万播放",
+   "categories": [
+    "综合"
+   ]
+  },
+  {
+   "source": "B站热门",
+   "title": "替法老疼的人，是怎么做出来的？设计思路分享",
+   "url": "https://www.bilibili.com/video/BV1Mx2azBEcV",
+   "heat": "350万播放",
+   "categories": [
+    "综合"
+   ]
+  },
+  {
+   "source": "B站热门",
+   "title": "我有一个超能力，按住这本书，我的声音就会变成字",
+   "url": "https://www.bilibili.com/video/BV1fk2azdENe",
+   "heat": "148万播放",
    "categories": [
     "综合"
    ]
@@ -230,25 +248,16 @@
    "source": "B站热门",
    "title": "喂！靓女，愣着干嘛接着写啊！！！！！",
    "url": "https://www.bilibili.com/video/BV1nm2szgEJw",
-   "heat": "169万播放",
+   "heat": "188万播放",
    "categories": [
     "综合"
    ]
   },
   {
    "source": "B站热门",
-   "title": "第一次录有点乱，没镜头感，拉垮了～不过到底我俩的手哪个跟猪蹄更像？",
-   "url": "https://www.bilibili.com/video/BV1iV2szYEvN",
-   "heat": "50万播放",
-   "categories": [
-    "综合"
-   ]
-  },
-  {
-   "source": "B站热门",
-   "title": "嫉妒是自卑的外化",
-   "url": "https://www.bilibili.com/video/BV1nN2izBEJm",
-   "heat": "21万播放",
+   "title": "当蜘蛛侠的能力终于配得上他的责任【鬼畜星探】",
+   "url": "https://www.bilibili.com/video/BV1fU2ez8E3r",
+   "heat": "85万播放",
    "categories": [
     "综合"
    ]
@@ -257,16 +266,7 @@
    "source": "B站热门",
    "title": "《请勿折叠》",
    "url": "https://www.bilibili.com/video/BV17W2kzSEWj",
-   "heat": "56万播放",
-   "categories": [
-    "综合"
-   ]
-  },
-  {
-   "source": "B站热门",
-   "title": "替奶蛙唐的人【鬼畜星探】",
-   "url": "https://www.bilibili.com/video/BV1mZ2xzpEih",
-   "heat": "236万播放",
+   "heat": "60万播放",
    "categories": [
     "综合"
    ]
@@ -408,6 +408,51 @@
   },
   {
    "source": "IT之家",
+   "title": "Grok 5 首批 3D 编程盲测成绩力压Opus 5.6、GPT-6.3 登顶：马斯克宣布扩大 10 倍内测规模，Epic CEO 称其比谷歌 Gemini 4 Neon 更可靠",
+   "url": "https://www.ithome.com/1/050/968.htm",
+   "heat": "",
+   "categories": [
+    "科技"
+   ]
+  },
+  {
+   "source": "IT之家",
+   "title": "中国广电“新视界”流媒体电视开播：京冀江浙沪等九省试点，24 路频道免费看",
+   "url": "https://www.ithome.com/1/050/967.htm",
+   "heat": "",
+   "categories": [
+    "综合"
+   ]
+  },
+  {
+   "source": "IT之家",
+   "title": "vivo Y700 Pro 轻享版上架预约：天玑 7400 满血版，1 月 5 日发布",
+   "url": "https://www.ithome.com/1/050/965.htm",
+   "heat": "",
+   "categories": [
+    "综合"
+   ]
+  },
+  {
+   "source": "IT之家",
+   "title": "通用汽车新专利主打“我的方向盘我做主”：可更换模块让油门、刹车都能用手控制",
+   "url": "https://www.ithome.com/1/050/964.htm",
+   "heat": "",
+   "categories": [
+    "综合"
+   ]
+  },
+  {
+   "source": "IT之家",
+   "title": "飞利浦 15.6 英寸便携显示器 16B1P3300A 开售：1080P 60Hz，549 元",
+   "url": "https://www.ithome.com/1/050/963.htm",
+   "heat": "",
+   "categories": [
+    "综合"
+   ]
+  },
+  {
+   "source": "IT之家",
    "title": "美国俄亥俄州立大学大力加码 AI，校长坦言学生是时代的“小白鼠”",
    "url": "https://www.ithome.com/1/050/962.htm",
    "heat": "",
@@ -492,52 +537,6 @@
    "source": "IT之家",
    "title": "直面 AI 网络攻防战：FydeOS 将浏览器与系统更新解耦，用户可快速部署安全补丁",
    "url": "https://www.ithome.com/1/050/949.htm",
-   "heat": "",
-   "categories": [
-    "科技"
-   ]
-  },
-  {
-   "source": "IT之家",
-   "title": "水上发电、水面制卤、水下养殖三不误，我国最大新型组件盐光互补项目在天津投产",
-   "url": "https://www.ithome.com/1/050/948.htm",
-   "heat": "",
-   "categories": [
-    "综合"
-   ]
-  },
-  {
-   "source": "IT之家",
-   "title": "唱跳 rap 打篮球：玩家将《NBA 2K》系列运球机制移植至《GTA6》游戏中",
-   "url": "https://www.ithome.com/1/050/947.htm",
-   "heat": "",
-   "categories": [
-    "娱乐",
-    "体育"
-   ]
-  },
-  {
-   "source": "IT之家",
-   "title": "马斯克、杨立昆罕见达成共识：没有任何 AI 大模型能实时控制机器人",
-   "url": "https://www.ithome.com/1/050/945.htm",
-   "heat": "",
-   "categories": [
-    "科技"
-   ]
-  },
-  {
-   "source": "IT之家",
-   "title": "小米 2027 年 1 月超级服务周开启，104 款手机可 8 折换电池",
-   "url": "https://www.ithome.com/1/050/944.htm",
-   "heat": "",
-   "categories": [
-    "科技"
-   ]
-  },
-  {
-   "source": "IT之家",
-   "title": "一键生成专属歌单：代码显示苹果正计划为 iOS 27 Apple Music 引入 AI 荐歌功能",
-   "url": "https://www.ithome.com/1/050/943.htm",
    "heat": "",
    "categories": [
     "科技"
@@ -682,7 +681,7 @@
    "source": "Hacker News",
    "title": "River-1-Base: 2.66T-parameter open-weight model",
    "url": "https://river.ai/river-1-base",
-   "heat": "1107分",
+   "heat": "1110分",
    "categories": [
     "科技"
    ]
@@ -691,7 +690,7 @@
    "source": "Hacker News",
    "title": "TRELLIS.3",
    "url": "https://microsoft.github.io/TRELLIS.3/",
-   "heat": "781分",
+   "heat": "784分",
    "categories": [
     "科技"
    ]
@@ -700,7 +699,7 @@
    "source": "Hacker News",
    "title": "What if the bottleneck is software demand, not supply?",
    "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
-   "heat": "571分",
+   "heat": "582分",
    "categories": [
     "科技"
    ]
@@ -709,7 +708,7 @@
    "source": "Hacker News",
    "title": "Ask HN: What career will you switch to when AI replaces developers?",
    "url": "https://news.ycombinator.com/item?id=51146328",
-   "heat": "522分",
+   "heat": "537分",
    "categories": [
     "科技"
    ]
@@ -718,7 +717,7 @@
    "source": "Hacker News",
    "title": "Ask HN: What tools are you using to avoid AI lock in?",
    "url": "https://news.ycombinator.com/item?id=51147014",
-   "heat": "483分",
+   "heat": "512分",
    "categories": [
     "科技"
    ]
@@ -727,7 +726,7 @@
    "source": "Hacker News",
    "title": "Stewart Brand has died",
    "url": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
-   "heat": "415分",
+   "heat": "457分",
    "categories": [
     "科技"
    ]
@@ -736,7 +735,7 @@
    "source": "Hacker News",
    "title": "Tell HN: Travis CI shutting down by July 2027",
    "url": "https://news.ycombinator.com/item?id=51150413",
-   "heat": "383分",
+   "heat": "388分",
    "categories": [
     "科技"
    ]
@@ -745,7 +744,7 @@
    "source": "Hacker News",
    "title": "The frustrations of Show HN in the AI age",
    "url": "https://timjansen.id/p/feed/post/21",
-   "heat": "360分",
+   "heat": "371分",
    "categories": [
     "科技"
    ]
@@ -754,7 +753,7 @@
    "source": "Hacker News",
    "title": "Newer Claude seems more willing to implement user tracking",
    "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
-   "heat": "296分",
+   "heat": "300分",
    "categories": [
     "科技"
    ]
@@ -763,16 +762,7 @@
    "source": "Hacker News",
    "title": "174 new Polymarket accounts bet 18.6x normal before the Iran strike",
    "url": "https://www.petervijeh.com/projects/iran-strike",
-   "heat": "243分",
-   "categories": [
-    "科技"
-   ]
-  },
-  {
-   "source": "Hacker News",
-   "title": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
-   "url": "https://ooopsie.dev/",
-   "heat": "223分",
+   "heat": "263分",
    "categories": [
     "科技"
    ]
@@ -781,25 +771,16 @@
    "source": "Hacker News",
    "title": "Vim flaw allows Linux, macOS command execution when opening files",
    "url": "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh",
-   "heat": "221分",
+   "heat": "240分",
    "categories": [
     "科技"
    ]
   },
   {
    "source": "Hacker News",
-   "title": "The 1931 Joy of Cooking’s ePub is ready for your phone or e-reader",
-   "url": "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/",
-   "heat": "215分",
-   "categories": [
-    "科技"
-   ]
-  },
-  {
-   "source": "Hacker News",
-   "title": "Detecting speech without AI in just 18 KiB of C",
-   "url": "https://arxiv.org/abs/2612.49265",
-   "heat": "207分",
+   "title": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
+   "url": "https://ooopsie.dev/",
+   "heat": "230分",
    "categories": [
     "科技"
    ]
@@ -808,7 +789,25 @@
    "source": "Hacker News",
    "title": "2026 in LLMs: The year of tools in a loop",
    "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
-   "heat": "198分",
+   "heat": "222分",
+   "categories": [
+    "科技"
+   ]
+  },
+  {
+   "source": "Hacker News",
+   "title": "Detecting speech without AI in just 18 KiB of C",
+   "url": "https://arxiv.org/abs/2612.49265",
+   "heat": "218分",
+   "categories": [
+    "科技"
+   ]
+  },
+  {
+   "source": "Hacker News",
+   "title": "The 1931 Joy of Cooking’s ePub is ready for your phone or e-reader",
+   "url": "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/",
+   "heat": "217分",
    "categories": [
     "科技"
    ]
@@ -826,7 +825,7 @@
    "source": "GitHub新星",
    "title": "achimala/superdream — An iOS emulator that gives classic games modern graphics.",
    "url": "https://github.com/achimala/superdream",
-   "heat": "★1004",
+   "heat": "★1017",
    "categories": [
     "科技"
    ]
@@ -835,7 +834,7 @@
    "source": "GitHub新星",
    "title": "koalabrezo/ValEngine — Free, open-source, fan-made VALORANT trainer with its own engine.",
    "url": "https://github.com/koalabrezo/ValEngine",
-   "heat": "★984",
+   "heat": "★1006",
    "categories": [
     "科技"
    ]
@@ -844,7 +843,7 @@
    "source": "GitHub新星",
    "title": "anomalyco/blood-sound — A code-first sound studio written in Blood",
    "url": "https://github.com/anomalyco/blood-sound",
-   "heat": "★403",
+   "heat": "★409",
    "categories": [
     "科技"
    ]
@@ -853,7 +852,7 @@
    "source": "GitHub新星",
    "title": "7shdcd77cb-ship-it/awesome-free-ai-apis — 3,992+ live truth-audited free AI, Photo/Video Gen, Parsing/SERP, AI Coworkers,",
    "url": "https://github.com/7shdcd77cb-ship-it/awesome-free-ai-apis",
-   "heat": "★381",
+   "heat": "★383",
    "categories": [
     "科技"
    ]
@@ -862,7 +861,7 @@
    "source": "GitHub新星",
    "title": "Khizarshah01/cloche — Your whole menu bar, under glass. A free Mac app.",
    "url": "https://github.com/Khizarshah01/cloche",
-   "heat": "★308",
+   "heat": "★336",
    "categories": [
     "科技"
    ]
@@ -871,7 +870,7 @@
    "source": "GitHub新星",
    "title": "hyp3rclaw/crayon-humans — Open-source 3D character creator & animation editor in the browser — zero instal",
    "url": "https://github.com/hyp3rclaw/crayon-humans",
-   "heat": "★300",
+   "heat": "★308",
    "categories": [
     "科技"
    ]
@@ -880,7 +879,7 @@
    "source": "GitHub新星",
    "title": "wenfengwang/paddock — #1 open-source platform for building self-improving, always-on agents at scale.",
    "url": "https://github.com/wenfengwang/paddock",
-   "heat": "★219",
+   "heat": "★225",
    "categories": [
     "科技"
    ]
@@ -889,7 +888,7 @@
    "source": "GitHub新星",
    "title": "marinaeconomiccollar/R0b-r-n-cheat —",
    "url": "https://github.com/marinaeconomiccollar/R0b-r-n-cheat",
-   "heat": "★194",
+   "heat": "★195",
    "categories": [
     "科技"
    ]
@@ -898,7 +897,7 @@
    "source": "GitHub新星",
    "title": "poteto/grok-5-aaa-experiments — Built with Grok 5",
    "url": "https://github.com/poteto/grok-5-aaa-experiments",
-   "heat": "★189",
+   "heat": "★194",
    "categories": [
     "科技"
    ]
@@ -907,7 +906,7 @@
    "source": "GitHub新星",
    "title": "oh-ashen-one/pokemon-legends-skyreach — A free, fan-made open-world Pokémon game in the browser. Explore, catch, battle,",
    "url": "https://github.com/oh-ashen-one/pokemon-legends-skyreach",
-   "heat": "★181",
+   "heat": "★193",
    "categories": [
     "科技"
    ]
@@ -916,7 +915,7 @@
    "source": "GitHub新星",
    "title": "Pominis/pominis — The open source AI studio for interactive series: write one sentence, make a ser",
    "url": "https://github.com/Pominis/pominis",
-   "heat": "★178",
+   "heat": "★181",
    "categories": [
     "科技"
    ]
@@ -934,7 +933,7 @@
    "source": "GitHub新星",
    "title": "fatih/grok-5-gamedev — How I built Ultora, a dark fantasy card roguelite, with Grok 5. Prompts, lightin",
    "url": "https://github.com/fatih/grok-5-gamedev",
-   "heat": "★145",
+   "heat": "★147",
    "categories": [
     "科技"
    ]
